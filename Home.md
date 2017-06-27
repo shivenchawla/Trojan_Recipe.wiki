@@ -76,7 +76,7 @@ Your code should look like this after step 4:
 ## Demonstration 
 ### Step 1: Create Jelly Bean emulator 
 a) Open the AVD Manager.  
-![DemonstrationStep1a](https://github.com/shivenchawla/Trojan_Recipe/wiki/media/demonstrationstep1a.jpg)  
+![DemonstrationStep1a](https://github.com/shivenchawla/Trojan_Recipe/wiki/media/demonstrationstep1a_step2a.jpg)  
 b) Click on ‘Create Virtual Device’  
 ![DemonstrationStep1b](https://github.com/shivenchawla/Trojan_Recipe/wiki/media/demonstrationstep1b.jpg)  
 c) As you create a new emulator, make sure that you select Jelly Bean as the System Image (shown below). If you do not have it, you can click ‘Download’ to install it.  
@@ -87,7 +87,7 @@ e) Click Finish.
 
 ### Step 2: Start two emulators 
 a) Open the “Android Virtual Device (AVD) Manager.”  
-![DemonstrationStep2a](https://github.com/shivenchawla/Trojan_Recipe/wiki/media/demonstrationstep2a.jpg)  
+![DemonstrationStep2a](https://github.com/shivenchawla/Trojan_Recipe/wiki/media/demonstrationstep1a_step2a.jpg)  
 b) Start your Jelly Bean emulator first and then the default emulator provided by Android Studio (Nexus 5 API 21 x86).  
 ![DemonstrationStep2b](https://github.com/shivenchawla/Trojan_Recipe/wiki/media/demonstrationstep2b.jpg)  
 c) When you start the emulators, take note of the port numbers at the top of the windows.   
